@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/"/>
+  </url>
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/"/>
+  </url>
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/privacy</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/en/privacy</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/terms</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/terms"/>
+  </url>
+  <url>
+    <loc>https://gaming-monster-lb.netlify.app/en/terms</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://gaming-monster-lb.netlify.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gaming-monster-lb.netlify.app/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gaming-monster-lb.netlify.app/terms"/>
+  </url>
+</urlset>

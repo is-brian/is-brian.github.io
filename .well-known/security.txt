@@ -1,0 +1,4 @@
+Contact: tel:+96181805908
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: ar, en
+Canonical: https://gaming-monster-lb.netlify.app/.well-known/security.txt
